@@ -1,0 +1,111 @@
+/* 全局初始化 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Microsoft YaHei", sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    padding: 40px 0;
+}
+
+/* 简历整体外框 */
+.resume-box {
+    width: 900px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 45px;
+    border: 2px solid #dcdfe6;
+    border-radius: 10px;
+    box-shadow: 0 0 18px rgba(0,0,0,0.07);
+}
+
+/* 大标题 */
+.main-title {
+    text-align: center;
+    font-size: 28px;
+    color: #2c3e50;
+    margin-bottom: 35px;
+    letter-spacing: 2px;
+}
+
+/* 每个模块边框 */
+.section {
+    border: 1px solid #e4e7ed;
+    border-radius: 8px;
+    padding: 22px;
+    margin-bottom: 25px;
+    background: #fdfdfd;
+}
+
+/* 模块小标题 */
+.section-title {
+    font-size: 20px;
+    color: #34495e;
+    border-left: 5px solid #3498db;
+    padding-left: 12px;
+    margin-bottom: 20px;
+}
+
+/* ====================== 基本信息布局 ====================== */
+.base-info-layout {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* 信息两列布局 */
+.info-list {
+    width: 70%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 20px;
+}
+
+.info-item {
+    font-size: 16px;
+    color: #333;
+}
+
+/* 右侧照片 */
+.photo-box {
+    width: 28%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.photo {
+    width: 150px;
+    height: 200px;
+    object-fit: cover;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* ====================== 列表样式 ====================== */
+.item-list {
+    padding-left: 22px;
+}
+
+.item-list li {
+    font-size: 16px;
+    color: #333;
+    line-height: 1.9;
+    margin-bottom: 8px;
+}
+
+/* ====================== 视频区域 ====================== */
+.video-box {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.practice-video {
+    width: 100%;
+    max-width: 650px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
